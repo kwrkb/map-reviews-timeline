@@ -1,5 +1,10 @@
 # Map Reviews Timeline
 
+> [!IMPORTANT]
+> このリポジトリはアーカイブ済みです。今後の機能追加・依存更新・脆弱性対応は行いません。利用する場合はフォークし、依存パッケージを更新してください。
+>
+> This repository is archived. No further features, dependency updates, or security fixes are planned. To use it, fork it and update the dependencies first.
+
 [English](#english) | [日本語](#日本語)
 
 ---
@@ -178,9 +183,9 @@ npm run check:fix
 
 ### 無料枠
 
-Google Maps Platformには月額 **$200の無料枠**があります：
-- Maps JavaScript API: 28,000回/月まで無料
-- Places API (New): 取得するフィールドによって課金が異なります
+無料で使える量は SKU（APIの種類）ごとに決まっています。最新の値は [Google Maps Platform の料金ページ](https://mapsplatform.google.com/pricing/) で確認してください。
+
+Places API (New) は、取得するフィールドによって課金が異なります。
 
 ### このアプリの利用料金目安
 
@@ -423,9 +428,9 @@ Change the sort order with the dropdown at the top of the timeline:
 
 #### Free Tier
 
-Google Maps Platform has a **$200 monthly free tier**:
-- Maps JavaScript API: Up to 28,000 requests/month free
-- Places API (New): Pricing varies by fields fetched
+Free usage is set per SKU (type of API). Check the [Google Maps Platform pricing page](https://mapsplatform.google.com/pricing/) for current values.
+
+Places API (New) pricing varies by the fields fetched.
 
 #### Estimated Usage Cost for This App
 
